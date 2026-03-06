@@ -1,0 +1,99 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #fdf6e3; 
+  font-family: Arial, sans-serif;
+}
+
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #fdf6e3;
+  padding: 30px; 
+  gap: 25px; 
+}
+
+.cards-grid {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  width: 100%;
+  gap: 25px; 
+}
+
+.card-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 15px;
+  border: 1px solid #dcd0b9;
+  overflow: hidden;
+}
+
+.componente-tres {
+  background-color: #e9d5a1;
+  flex: 1.5; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #706b5e;
+  font-size: 0.9rem;
+  padding: 20px;
+  text-align: center;
+}
+
+.titulo {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #555;
+  letter-spacing: 1px;
+}
+
+.componente-uno {
+  background-color: #f5e6c4;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  border: 1px solid #dcd0b9;
+  color: #706b5e;
+  font-weight: 500;
+}
+
+.cards-grid {
+  display: flex;
+  flex: 1; 
+  gap: 20px;
+  width: 100%;
+}
+
+.titulo {
+  flex: 2; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #555;
+}
+
+.componente-dos {
+  background-color: #da9f3d;
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 500;
+}
